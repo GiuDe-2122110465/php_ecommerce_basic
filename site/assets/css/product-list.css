@@ -1,0 +1,15 @@
+ /* Đảm bảo chiều cao tối thiểu cho nội dung */
+        .main-content {
+            min-height: calc(100vh - 64px - 100px); /* 100vh - chiều cao header - chiều cao footer */
+        }
+        /* Custom scrollbar cho danh mục (nếu cần) */
+        .category-list::-webkit-scrollbar {
+            width: 4px;
+        }
+        .category-list::-webkit-scrollbar-thumb {
+            background: #d1d5db;
+            border-radius: 2px;
+        }
+        .category-list::-webkit-scrollbar-track {
+            background: transparent;
+        }

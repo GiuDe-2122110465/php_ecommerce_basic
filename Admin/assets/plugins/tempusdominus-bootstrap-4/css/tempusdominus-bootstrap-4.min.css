@@ -1,0 +1,81 @@
+iğdeOrduRizeSakaryaSamsunSiirtSinopSivasTekirdağTokatTrabzonTunceliSanlıurfaUşakVanYozgatZonguldakAksarayBayburtKaramanKırıkkaleBatmanŞırnakBartinArdahanIgdirYalovaOsmaniyeDuzceAdanaAdiyamanAfyonAğrıAmasyaAnkaraAntalyaArtvinAydinAlajuelaCartagoGuanacasteHerediaLimónPuntarenasSan JoséÜhtegi jaotist poleKrediitkaartTehingEi saa täita* Sisaldab veebis sisestatud andmeid, mis salvestati automaatselt Microsoft Edge’iSSAIFSDSalvestage teave oma Microsofti kontole, et vorme kiiresti täita.Salvestage teave Microsoft Edge’is, et vorme kiiresti täita.Uus teatis, $1. Vajutage klahvi F6, kuni jõuate teatiseni.Ettevõte: $1.Salvestatud aadresse saate kasutada kõigis Microsofti teenustes. Need andmed salvestatakse teie Microsofti kontole.Telefoninumbri sisestamise väliOmavalitsusNimega asukohtFoneetiline nimiJuhilubaID-kaartPassSõidukTeadaoleva reisija numberKahjutustamisnumberEelväljaanneLisa juhilubaID-kaardi lisamineLisa passLisa sõidukTeadaoleva reisija numbri lisamineLisa kahjutustamisnumber?Redigeeri juhilubaID-kaardi redigeerimineRedigeeri passiRedigeeri sõidukitTeadaoleva reisija numbri redigeerimineRedigeeri kahjutustamisnumbritKustuta juhilubaID-kaardi kustutamineKustuta passKustuta sõidukTeadaoleva reisija numbri kustutamineKustuta kahjutustamisnumber?NumberVäljaandmiskuupäevMudelNumbrimärkPlaadi olekVIN (sõiduki identifitseerimisnumber)Halda teavetAutomaattäitmine muutus just paremaksLülitage sisse täiustatud automaattäitmine, et automaatselt täita rohkem väljuTäida rohkem välju kiireminiTäiustatud automaattäitmine mõistab vorme paremini ja saab need teie eest kiiremini automaatselt täitaSoovituste pakkumiseks ja selle funktsiooni täiustamiseks jagatakse lehe URL-i ja sisu Google’iga. Saate muuta meelt igal ajal ja $1.lisateave täiustatud automaattäite kohta sätetesDomeeni $1 lemmikudTeisalda kohta…{COUNT, plural,
+     =0 {Pole}
+     =1 {1 üksus. Sisaldab aadressiriba automaattekste.}
+     one {# üksust. Sisaldab aadressiriba automaattekste.}
+     other {# üksust. Sisaldab aadressiriba automaattekste.}}{COUNT, plural,
+     =0 {Vähemalt 1 üksus sünkroonitud seadmetes. Tühjendab ajaloo kõigist sisselogitud seadmetest, mis sünkroonivad.}
+     =1 {1 üksus ja rohkem sünkroonitud seadmetes. Tühjendab ajaloo kõigist sisselogitud seadmetest, mis sünkroonivad.}
+     one {# üksust ja rohkem sünkroonitud seadmetes. Tühjendab ajaloo kõigist sisselogitud seadmetest, mis sünkroonivad.}
+     other {# üksust ja rohkem sünkroonitud seadmetes. Tühjendab ajaloo kõigist sisselogitud seadmetest, mis sünkroonivad.}}Vähemalt 1 saidilt sünkroonitud seadmetes{DOMAIN_COUNT, plural,
+      =1 {+ 1 sait}
+      one {+ # sait}
+      other {+ # sait}}{DOMAIN_COUNT, plural,
+      =1 {+ 1 sait (veel sünkroonitud seadmetes)}
+      one {+ # saiti (veel sünkroonitud seadmetes)}
+      other {+ # saiti (veel sünkroonitud seadmetes)}}Alates $1$2Allikas $1$1 (veel sünkroonitud seadmetes)Vabastab alla $1. Järgmisel külastuskorral võib mõni sait aeglasemalt laadida.Vabastab alla 1 MB. Järgmisel külastuskorral võib mõni sait aeglasemalt laadida.{COUNT, plural,
+     =0 {Pole}
+     =1 {1 parool (domeenidele $1)}
+     =2 {2 parooli (domeenidele $1)}
+     one {# parooli (domeenidele $1)}
+     other {# parooli (domeenidele $1)}}{COUNT, plural,
+     =0 {Pole}
+     =1 {1 parool ($1, sünkroonitud)}
+     =2 {2 parooli ($1, sünkroonitud)}
+     one {# parooli ($1, sünkroonitud)}
+     other {# parooli ($1, sünkroonitud)}}{COUNT, plural,
+     =0 {Puudub}
+     =1 {1 parool teie kontol ($1 jaoks)}
+     one {# parooli teie kontol ($1 jaoks)}
+     other {# parooli teie kontol ($1 jaoks)}}{COUNT, plural,
+     =0 {Pole}
+     =1 {$1}
+     =2 {$1, $2}
+     one {$1, $2, $3}
+     other {$1, $2, $3}}{COUNT, plural,
+    =1 {ja veel üks}
+    one {ja veel #}
+    other {ja veel #}}{COUNT, plural,
+     =0 {Pole}
+     =1 {sisselogimise andmed 1 konto jaoks}
+     one {sisselogimise andmed # konto jaoks}
+     other {sisselogimise andmed # konto jaoks}}$1; $2{COUNT, plural,
+     =0 {Pole}
+     =1 {1 sait}
+     one {# saiti}
+     other {# saiti}}{COUNT, plural,
+     =1 {1 makseviis}
+     one {# makseviis}
+     other {# makseviisi}}{COUNT, plural,
+     =1 {1 aadress}
+     one {# aadressi}
+     other {# aadressi}}{COUNT, plural,
+     =1 {1 soovitus}
+     one {# soovitust}
+     other {# soovitust}}{COUNT, plural,
+     =1 {1 muu soovitus}
+     one {# muud soovitust}
+     other {# muud soovitust}}{COUNT, plural,
+     =1 {1 muu}
+     one {# muud}
+     other {# muud}}$1 (sünkroonitud)$1, $2 (sünkroonitud)$1, $2, $3$1, $2, $3 (sünkroonitud){COUNT, plural,
+      =0 {Pole}
+      =1 {1 saidilt. Logib teid enamikult saitidelt välja.}
+      one {# saidilt. Logib teid enamikult saitidelt välja.}
+      other {# saidilt. Logib teid enamikult saitidelt välja.}}{COUNT, plural,
+     =0 {Pole}
+     =1 {1 üksus}
+     one {# üksust}
+     other {# üksust}}{COUNT, plural,
+     =0 {Pole}
+     =1 {Üks rakendus: $1.}
+     one {# rakendust: $1.}
+     other {# rakendust: $1.}}Jälgite seda toodet.See veebileht on salvestatud asukohta $1.Siin saate vaadata kõiki oma jälgitud tooteidLõpeta hinna jälgimineMis on ostlemisloend?Uus nutikas kaust, mis aitab teil salvestada kõik ostulehed ühte kohta, automaatselt jälgida hindu, hankida hinnaülevaateid ja palju muudHinnaajaluguPrice history across the web for this optionMadala hinnaga variantKõrge hinnaga variantTüüpiline hindHinna salvestamine ja jälgimineOstuvalikudTüüpilised hinnad põhinevad veebipoodide hindadel viimase 90 päeva jooksul.Sirvimisrežiimi, saate aktiveerida vormirežiimi, et kasutada graafikul hinnamuutuste läbivaatamiseks vasak- ja paremnooltRääkige meile oma kogemusestSee hind on madalSee hind on kõrgeSee hind on tüüpilineKui hind mõnel saidil langeb, saate sellest teada.Midagi läks valesti. Teie muudatust ei salvestatud.Kasutage seda koodi maksma siirdudes. Kehtib kuni $1.Kasutage seda koodi maksma siirdudes.Müüja kasutustingimused$1 esitatud kasutustingimusedMüüja kasutustingimuste vaatamineKõik variandid on enamasti $1 – $2Kõik variandid on enamasti $1Enamasti $1 – $2Enamasti $1Hinnaajalugu veebisHind on madalHind on kõrgeOstunimekiriCopyAdd similar products you want to compareOpen$2, $3 $4 tsitaat $1. $5. $6.VõrdlusUus tabelVõrdlustabeli kustutamineTabelisse lisatud lehtede vahekaardipealkirjad ja URL-id saadetakse Google’ile, salvestatakse teie kontole $1 ning inimestest läbivaatajad võivad neid funktsiooni täiustamiseks vaadata.Vahekaardi lisamineKõigepealt avage vahekaarte ja külastage saiteVõrrelge tooteidSaate lisada sarnaste toodetega vahekaarte, et hõlpsalt võrrelda teile olulisi üksikasjuKas võrrelda tabeleid?Kas võrrelda kategooriat $1?Saatke võrdlemise jaoks tagasisidetLisateave võrdlustabelite kohtaKontrollige ühendust ja proovige uuestiOpen product page in new tabKas lisada võrdlusse?Võrdlusse lisatudLisa tabelisse $1Lisatud tabelisse $1Hiljuti vaadatudVeeru eemaldamineTabeli ümbernimetamineKuva kõik võrdlustabelidEttepanekudVõrdlustabel on täis. Uute veergude lisamiseks eemaldage veerud.Rohkem tabelite võrdluse toiminguidTabeli pealkirja võrdlemine, teksti redigeerimineVõrdlustabelite kuvamiseks lülitage sünkroonimine sisseVõrdlus pole praegu saadavalVõrdlus: $1{ITEMS, plural,
+      =1 {{ITEMS} toode}
+      one {{ITEMS} toode}
+      other {{ITEMS} toodet}}Võrdlustabelid$1 on valitud{COUNT, plural,
+      =1 {{COUNT} tabel on kustutatud}
+      one {{COUNT} tabel on kustutatud}
+      other {{COUNT} tabelit on kustutatud}}Sarnaste toodete kõrvuti võrdlusSee funktsioon kasutab tehisintellekti ja pole alati õigeTabelisse lisatud lehtede vahekaardipealkirjad ja URL-id saadetakse Google’ileVõrdlustabelid salvestatakse teie kontole $1Uus võrdlustabelAva arvuti puhverserveri sättedChromiumavatud lähtekoodiga tarkvaraKas edastada vorm uuesti?Leht, mida otsite, kasutas teie sisestatud teavet. Sellele lehele naasmine võib kaasa tuua mis tahes teie tehtud toimingu kordamise. Kas soovite jätkata?Artiklit ei leitudTaotletud artiklit ei leitudAndmeid ei leitudEiratakse, kuna „lubatud“ või „keelatud“ loend on puudu.Eiratakse, kuna keelamisloend sisaldab mustrit, mis võrdub väärtusega '*', mis on võrdne poliitika keelamisega.Teie administraator on nende andmete kopeerimise keelanud.Administraator on blokeerinud selle sisu siia kleepimise.Selle sisu kleepimine sellele saidile pole lubatudSelle sisu kleepimine sellele saidile pole soovitatavSellelt saidilt kopeerimine pole lubatudSellelt saidilt kopeerimine pole soovitatavTeie administraator on selle toimingu blokeerinud.See toiming võib rikkuda teie asutuse poliitikaidKleebi ikkagiKopeeri ikkagiÄra kleebiÄra kopeeriAdministraator on dinosaurusemängu välja lülitanud.Värskendage, et esitada uuesti selle lehe laadimiseks vajalikud andmed.Privaatvõrgu seadmete või serveritega ühenduse lubamiseks vajutage uuesti laadimise nuppu.Kontrollige võrgukaableid, modemit ja marsruutereid.Kontrollige oma turvalisi DNS-i sätteidKontrollige oma turvalisi DNS-i sätteid. Võimalik, et olete konfigureerinud turvalise DNS-serveri, millega ühendused ei tööta.Kontrollige oma DNS-i sätteid. Me ei saanud lehte laadida.Kui te pole kindel, mida see tähendab, pöörduge oma asutuse poole.Kui see on juba loetletud programmina, millel on lubatud võrgule juurde pääseda, proovige
+      see loendist eemaldada ja uuesti lisada.Puhverserveri kasutamise korral:<a href="javascript:portalSignin()">Sisselogimine</a> Wi-Fi-võrkuAsutuse poliitikate kontrollimineKülastage aadressi <strong>edge://policy</strong> blokeeritud URL-ide ja muude teie organisatsiooni jõustatud poliitikate loendi vaatamiseks.Toetuseta protokollKlient ja server ei toeta ühist SSL-protokolli versiooni või šifrikomplekti.Proovige <a href="$1">külastada saidi avalehe</a>.Sellele lehele ei pääse kahjuks juurdeNäib, et teie Interneti-ühendus on blokeeritudVõrguühendus puudubSee rakendus puudub või on kahjustatudSelle rakenduse arendusserveriga ei saa ühendustSelle rakenduse käivitamiseks lubage isoleeritud veebirakenduse arendusrežiim uuestiTaotletud lehte ei leitud rakendusestSelle saidi salvestatud koopiat ei saa laadidaTeie ühendus katkestatiSeda <span>$1</span> lehte ei leitud<span>$1</span> on blokeeritudlingid "<span>$1</span>" on blokeeritudNäib, et veebilehel <strong jscontent="failedUrl">$1</strong> on probleeme või see on püsivalt uude veebiaadressi teisaldatud.<strong jscontent="hostName">$1</strong> vastamiseks kulus liiga palju aegaÜhendus lähtestati.Näib, <strong>$1</strong> ühenduse sulgenud.<strong jscontent="hostName">$1</strong> pole praegu kättesaadavTuvastati võrgumuudatus.<strong>$1</strong> keeldus ühenduse loomisest.<strong>$1</strong> serveri IP-aadressi ei leitud.Sellel töö- või kooli sisevõrgusaidil on välise veebisaidiga sama URL.
+    <br />$1<br />
+    Proovige ühendust võtta oma organisatsiooniga.<strong jscontent="failedUrl">$1</strong> pole kättesaadav.<strong jscontent="failedUrl">$1</strong> fail pole loetav.  Võimalik, et see on teisaldatud või eemaldatud või blokeerivad failiõigused juurdepääsu.Tulemüür või viirusetõrjetarkvara võib olla ühenduse blokeerinud.Tundub, et puhverserveril on probleem või et aadress on vale.Selle saidi (vahemällu) salvestatud koopia oli loetamatu.Teie arvuti läks unerežiimi.Veebiaadressi veebilehte ei leitud: <strong>$1</strong>See võib olla teisaldatud, redigeeritud või kustutatud.<strong>$1</strong> teid liiga palju kordi ümber suunanud.<strong>$1</strong> ei saatnud andmeid.<strong>$1</strong> saatis sobimatu vastuse.Hosti <strong jscontent="hostName">$1</strong> <abbr id="dnsDefinition">DNS-aadressi</abbr> ei leitud… diagnoosime praegu probleemi.Juurdepääs <span>$1</span> keelatiJuurdepääs failile on keelatudTeil pole selle lehe kuvamiseks kasutaja õigusi.Võimalik
